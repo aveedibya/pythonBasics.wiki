@@ -6,4 +6,4 @@ Start by just downloading the entire folder by clicking on the green Clone or Do
 
 ### Learn the Basics
 
-The Python_Basics.py file is supposed to be a hands-on working file. Open the file in Spyder and follow the comments in the file. Feel free to run each line, see the results and play around with the codes. To get you started, I will walk you through the first few lines:
+The Python_Basics.py file is supposed to be a hands-on working file. Open the file in Spyder and follow the comments in the file. Feel free to run each line, see the results and play around with the codes.
