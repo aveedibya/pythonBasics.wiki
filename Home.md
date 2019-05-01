@@ -1,4 +1,4 @@
-## **Welcome to Python Basics getting started guide.**
+## **Welcome to Python getting started guide.**
 
 First things first! Get Python and an editor installed and set up. Technically, you can use any editor and install python in any way you like. But, I have listed some steps I personally find convenient.
 
